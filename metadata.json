@@ -1,0 +1,6 @@
+{
+  "name": "OMAR EDUCATIONAL – منصة النماذج الاسترشادية 2027",
+  "description": "منصة تعليمية متكاملة لطلاب الصف الثالث الإعدادي في مصر لتوفير النماذج الاسترشادية والامتحانات وملفات PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
